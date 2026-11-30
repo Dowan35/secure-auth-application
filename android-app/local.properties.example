@@ -1,0 +1,9 @@
+# Copiez ce fichier en "local.properties" (sans ".example") et remplissez
+# vos vraies valeurs. "local.properties" est ignoré par git — jamais uploadé.
+#
+# sdk.dir=... est normalement déjà ajouté automatiquement par Android Studio
+# en haut de votre local.properties existant ; ne le supprimez pas.
+
+backend.base.url=http://VOTRE_IP_TAILSCALE:3000
+cloud.project.number=VOTRE_NUMERO_PROJET_GCP
+tailscale.domain=VOTRE_IP_TAILSCALE
